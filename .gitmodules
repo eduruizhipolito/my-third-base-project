@@ -1,0 +1,3 @@
+[submodule "10DaysOfBase/Day3/paymasterdemo/RewardContract/lib/forge-std"]
+	path = 10DaysOfBase/Day3/paymasterdemo/RewardContract/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
